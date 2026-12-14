@@ -1,0 +1,180 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "QemuWacomPlugin/1.0.0": {
+        "dependencies": {
+          "OpenTabletDriver": "0.6.8.1"
+        },
+        "runtime": {
+          "QemuWacomPlugin.dll": {}
+        }
+      },
+      "HidSharpCore/1.3.0": {
+        "runtime": {
+          "lib/net8.0/HidSharpCore.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "JetBrains.Annotations/2026.2.0": {
+        "runtime": {
+          "lib/netstandard2.0/JetBrains.Annotations.dll": {
+            "assemblyVersion": "4242.42.42.42",
+            "fileVersion": "2026.2.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.1"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.125.57005"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.1": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.125.57005"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.4": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.4.30916"
+          }
+        }
+      },
+      "OpenTabletDriver/0.6.8.1": {
+        "dependencies": {
+          "HidSharpCore": "1.3.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.1",
+          "Newtonsoft.Json": "13.0.4",
+          "OpenTabletDriver.Configurations": "0.6.8.1",
+          "OpenTabletDriver.Native": "0.6.8.1",
+          "OpenTabletDriver.Plugin": "0.6.8.1"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTabletDriver.dll": {
+            "assemblyVersion": "0.6.8.1",
+            "fileVersion": "0.6.8.1"
+          }
+        }
+      },
+      "OpenTabletDriver.Configurations/0.6.8.1": {
+        "dependencies": {
+          "Newtonsoft.Json": "13.0.4",
+          "OpenTabletDriver.Plugin": "0.6.8.1"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTabletDriver.Configurations.dll": {
+            "assemblyVersion": "0.6.8.1",
+            "fileVersion": "0.6.8.1"
+          }
+        }
+      },
+      "OpenTabletDriver.Native/0.6.8.1": {
+        "runtime": {
+          "lib/net10.0/OpenTabletDriver.Native.dll": {
+            "assemblyVersion": "0.6.8.1",
+            "fileVersion": "0.6.8.1"
+          }
+        }
+      },
+      "OpenTabletDriver.Plugin/0.6.8.1": {
+        "dependencies": {
+          "JetBrains.Annotations": "2026.2.0",
+          "Newtonsoft.Json": "13.0.4"
+        },
+        "runtime": {
+          "lib/net10.0/OpenTabletDriver.Plugin.dll": {
+            "assemblyVersion": "0.6.8.1",
+            "fileVersion": "0.6.8.1"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QemuWacomPlugin/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "HidSharpCore/1.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R+eunrl7X65gdYYsle6r1Cxa/OmdOBjV5HuIvw2nbSCcSsWuYFgMuQQFeB7if7P+fX3rI/zfUqpYaXwKvy9Mng==",
+      "path": "hidsharpcore/1.3.0",
+      "hashPath": "hidsharpcore.1.3.0.nupkg.sha512"
+    },
+    "JetBrains.Annotations/2026.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-drvAEaI7Xf4wU6dx4UTB9MoZWXZlraaQ0qoeThPQ411FxNhId7QdUTukIC9I8aUHP0ycAaGwZNKqSvfOZQvUlg==",
+      "path": "jetbrains.annotations/2026.2.0",
+      "hashPath": "jetbrains.annotations.2026.2.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zerXV0GAR9LCSXoSIApbWn+Dq1/T+6vbXMHGduq1LoVQRHT0BXsGQEau0jeLUBUcsoF/NaUT8ADPu8b+eNcIyg==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oIy8fQxxbUsSrrOvgBqlVgOeCtDmrcynnTG+FQufcUWBrwyPfwlUkCDB2vaiBeYPyT+20u9/HeuHeBf+H4F/8g==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/10.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pdgNNMai3zv51W5aq268sujXUyx7SNdE2bj1wZcWjAQrKMFZV260lbqYop1d2GM67JI1huLRwxo9ZqnfF/lC6A==",
+      "path": "newtonsoft.json/13.0.4",
+      "hashPath": "newtonsoft.json.13.0.4.nupkg.sha512"
+    },
+    "OpenTabletDriver/0.6.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iOkGU1BFTcPswiZJ7BsSNyk1bvZqfawQ81N0SjZpneBw4Fz9nEG9d+SAZOSTRF4zAXdk35yuyVlSvwj+SKo+Eg==",
+      "path": "opentabletdriver/0.6.8.1",
+      "hashPath": "opentabletdriver.0.6.8.1.nupkg.sha512"
+    },
+    "OpenTabletDriver.Configurations/0.6.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-A8VLzkOYAaujtiVkKtdRYEoY1bxFAcvx9+iyXq0uRHul7EuW0dPbijEikFcHcYYGsxxI8jA4AOhILHcNUVnCcA==",
+      "path": "opentabletdriver.configurations/0.6.8.1",
+      "hashPath": "opentabletdriver.configurations.0.6.8.1.nupkg.sha512"
+    },
+    "OpenTabletDriver.Native/0.6.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rUfR/Z24Pr5m+A9wDDrPmfh0uZP76VDI8vpCgsRc84DqlPgwToV44V6+G/ZybOCyYN2tyzdhP+46j9ZZmk+mkA==",
+      "path": "opentabletdriver.native/0.6.8.1",
+      "hashPath": "opentabletdriver.native.0.6.8.1.nupkg.sha512"
+    },
+    "OpenTabletDriver.Plugin/0.6.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EpX1/nW0EmftLZlGXgBgXT4F8TJy43FsNw46ipBFWU5nBCzfFVQX5P5+cQ/DOH8bB61b7qczB0A0LxpTawQbTA==",
+      "path": "opentabletdriver.plugin/0.6.8.1",
+      "hashPath": "opentabletdriver.plugin.0.6.8.1.nupkg.sha512"
+    }
+  }
+}

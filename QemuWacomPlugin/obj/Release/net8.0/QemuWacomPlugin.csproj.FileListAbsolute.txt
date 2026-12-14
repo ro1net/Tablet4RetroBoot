@@ -1,0 +1,5 @@
+/var/lib/retroboot/sys-storage/rolbox/RetroBoot/opentabletdriver/QemuWacomPlugin/obj/Release/net8.0/QemuWacomPlugin.GeneratedMSBuildEditorConfig.editorconfig
+/var/lib/retroboot/sys-storage/rolbox/RetroBoot/opentabletdriver/QemuWacomPlugin/obj/Release/net8.0/QemuWacomPlugin.AssemblyInfoInputs.cache
+/var/lib/retroboot/sys-storage/rolbox/RetroBoot/opentabletdriver/QemuWacomPlugin/obj/Release/net8.0/QemuWacomPlugin.AssemblyInfo.cs
+/var/lib/retroboot/sys-storage/rolbox/RetroBoot/opentabletdriver/QemuWacomPlugin/obj/Release/net8.0/QemuWacomPlugin.csproj.CoreCompileInputs.cache
+/var/lib/retroboot/sys-storage/rolbox/RetroBoot/opentabletdriver/QemuWacomPlugin/obj/Release/net8.0/QemuWacomPlugin.sourcelink.json
