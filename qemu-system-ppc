@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
+REAL_BIN="${SCRIPT_DIR}/qemu-system-ppc.real"
+
+EXTRA_ARGS=(
+  -chardev "socket,id=wacom0,path=/tmp/otd-wacom.sock,server=on,wait=off"
+  -device "pci-ohci,id=ohci"
+  -device "usb-wacom-tablet,bus=ohci.0,chardev=wacom0"
+)
+
+exec "$REAL_BIN" "${EXTRA_ARGS[@]}" "$@"
